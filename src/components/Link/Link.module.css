@@ -1,0 +1,33 @@
+.link {
+  color: var(--cf-theme-link);
+  font-weight: var(--cf-font-weight-strong);
+  text-decoration: underline;
+  text-decoration-thickness: var(--cf-border-width);
+  text-underline-offset: var(--cf-space-1);
+}
+
+@media (hover: hover) {
+  .link:hover {
+    text-decoration-style: wavy;
+  }
+}
+
+.link:focus-visible {
+  border-radius: var(--cf-border-radius);
+  outline: var(--cf-border-focus-width) solid var(--cf-theme-focus);
+  outline-offset: var(--cf-space-1);
+}
+
+.icon {
+  display: inline-block;
+  margin-inline-start: var(--cf-space-1);
+}
+
+.hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
