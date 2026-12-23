@@ -8,10 +8,11 @@
   },
   "scripts": {
     "tokens": "node scripts/build-tokens.mjs",
+    "site": "npm run tokens && vite",
     "catalogo": "npm run tokens && storybook dev -p 6006",
-    "catalogo:build": "npm run tokens && storybook build -o dist-catalogo",
     "tipos": "npm run tokens && tsc --noEmit",
-    "testes": "npm run tokens && vitest run"
+    "testes": "npm run tokens && vitest run",
+    "build": "npm run tipos && vite build && storybook build -o dist/catalogo"
   },
   "dependencies": {
     "@fontsource/ibm-plex-mono": "^5.3.2",

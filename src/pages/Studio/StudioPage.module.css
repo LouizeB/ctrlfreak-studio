@@ -1,0 +1,32 @@
+.bar {
+  padding: var(--cf-space-4);
+  background: var(--cf-theme-background);
+  color: var(--cf-theme-text);
+}
+
+.barInner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--cf-space-2) var(--cf-space-5);
+  max-width: var(--cf-layout-page);
+  margin-inline: auto;
+}
+
+.links {
+  display: flex;
+  gap: var(--cf-space-5);
+  margin: 0;
+  padding: 0;
+  font-family: var(--cf-font-family-body);
+  font-size: var(--cf-font-size-body);
+  line-height: var(--cf-font-line-height-body);
+  list-style: none;
+}
+
+@media (min-width: 48rem) {
+  .bar {
+    padding-inline: var(--cf-space-6);
+  }
+}

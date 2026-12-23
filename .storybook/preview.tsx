@@ -4,7 +4,7 @@ import '../src/styles.css';
 const preview: Preview = {
   parameters: {
     a11y: { test: 'error' },
-    options: { storySort: { order: ['Comece aqui', 'Componentes', ['Texto', 'Botão', 'Link', 'Card', 'Seção']] } },
+    options: { storySort: { order: ['Comece aqui', 'Componentes', ['Texto', 'Botão', 'Link', 'Card', 'Seção'], 'Páginas'] } },
   },
   globalTypes: {
     theme: {
