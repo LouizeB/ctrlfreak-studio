@@ -1,0 +1,8 @@
+node_modules/
+dist-catalogo/
+src/tokens/
+*.log
+.DS_Store
+.env
+.env.*
+.vercel/
