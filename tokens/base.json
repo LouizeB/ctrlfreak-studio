@@ -1,0 +1,62 @@
+{
+  "color": {
+    "$type": "color",
+    "system-black": { "$value": "#101010" },
+    "desktop-white": { "$value": "#F5F5F0" },
+    "toxic-lime": { "$value": "#C1FF00" },
+    "messenger-blue": { "$value": "#2855FF" },
+    "digital-lavender": { "$value": "#B49AFF" },
+    "bubblegum-pink": { "$value": "#FF71B8" },
+    "error-orange": { "$value": "#FF5722" },
+    "chrome-silver": { "$value": "#C8CCD4" }
+  },
+  "space": {
+    "$type": "dimension",
+    "1": { "$value": "4px" },
+    "2": { "$value": "8px" },
+    "3": { "$value": "12px" },
+    "4": { "$value": "16px" },
+    "5": { "$value": "24px" },
+    "6": { "$value": "32px" }
+  },
+  "size": {
+    "$type": "dimension",
+    "touch-target": { "$value": "48px" }
+  },
+  "border": {
+    "$type": "dimension",
+    "width": { "$value": "2px" },
+    "radius": { "$value": "6px" },
+    "focus-width": { "$value": "3px" }
+  },
+  "shadow": {
+    "$type": "dimension",
+    "offset": { "$value": "4px" }
+  },
+  "font": {
+    "family": {
+      "$type": "fontFamily",
+      "title": { "$value": ["Space Grotesk", "sans-serif"] },
+      "body": { "$value": ["Inter", "sans-serif"] },
+      "system": { "$value": ["IBM Plex Mono", "monospace"] }
+    },
+    "size": {
+      "$type": "dimension",
+      "body": { "$value": "1rem" }
+    },
+    "line-height": {
+      "$type": "number",
+      "body": { "$value": 1.5 }
+    },
+    "weight": {
+      "$type": "fontWeight",
+      "regular": { "$value": 400 },
+      "strong": { "$value": 600 },
+      "title": { "$value": 700 }
+    }
+  },
+  "motion": {
+    "$type": "duration",
+    "fast": { "$value": "120ms" }
+  }
+}

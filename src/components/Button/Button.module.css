@@ -1,0 +1,64 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--cf-size-touch-target);
+  padding: var(--cf-space-2) var(--cf-space-5);
+  border: var(--cf-border-width) solid var(--cf-theme-outline);
+  border-radius: var(--cf-border-radius);
+  box-shadow: var(--cf-shadow-offset) var(--cf-shadow-offset) 0 var(--cf-theme-outline);
+  font-family: var(--cf-font-family-body);
+  font-size: var(--cf-font-size-body);
+  font-weight: var(--cf-font-weight-strong);
+  line-height: var(--cf-font-line-height-body);
+  text-align: center;
+  cursor: pointer;
+  transition:
+    transform var(--cf-motion-fast),
+    box-shadow var(--cf-motion-fast);
+}
+
+.primary {
+  background: var(--cf-theme-action-primary-background);
+  color: var(--cf-theme-action-primary-text);
+}
+
+.secondary {
+  background: var(--cf-theme-action-secondary-background);
+  color: var(--cf-theme-action-secondary-text);
+}
+
+@media (hover: hover) {
+  .button:hover:enabled {
+    transform: translate(
+      calc(var(--cf-shadow-offset) / 2),
+      calc(var(--cf-shadow-offset) / 2)
+    );
+    box-shadow: calc(var(--cf-shadow-offset) / 2) calc(var(--cf-shadow-offset) / 2) 0
+      var(--cf-theme-outline);
+  }
+}
+
+.button:active:enabled {
+  transform: translate(var(--cf-shadow-offset), var(--cf-shadow-offset));
+  box-shadow: 0 0 0 var(--cf-theme-outline);
+}
+
+.button:focus-visible {
+  outline: var(--cf-border-focus-width) solid var(--cf-theme-focus);
+  outline-offset: calc(var(--cf-shadow-offset) + var(--cf-border-width));
+}
+
+.button:disabled {
+  background: var(--cf-theme-action-disabled-background);
+  color: var(--cf-theme-action-disabled-text);
+  border-style: dashed;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button {
+    transition: none;
+  }
+}
