@@ -1,5 +1,5 @@
 node_modules/
-dist-catalogo/
+dist/
 src/tokens/
 *.log
 .DS_Store

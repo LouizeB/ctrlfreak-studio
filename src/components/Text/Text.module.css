@@ -23,6 +23,7 @@
 .body,
 .caption {
   max-width: var(--cf-layout-reading);
+  text-wrap: pretty;
   font-family: var(--cf-font-family-body);
   font-weight: var(--cf-font-weight-regular);
   line-height: var(--cf-font-line-height-body);
