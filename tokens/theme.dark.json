@@ -1,0 +1,15 @@
+{
+  "theme": {
+    "$type": "color",
+    "background": { "$value": "{color.system-black}", "$description": "Fundo da tela" },
+    "text": { "$value": "{color.desktop-white}", "$description": "Texto principal" },
+    "outline": { "$value": "{color.desktop-white}", "$description": "Contornos e sombras rígidas" },
+    "focus": { "$value": "{color.digital-lavender}", "$description": "Anel de foco do teclado" },
+    "action-primary-background": { "$value": "{color.toxic-lime}", "$description": "Fundo da ação principal" },
+    "action-primary-text": { "$value": "{color.system-black}", "$description": "Texto da ação principal" },
+    "action-secondary-background": { "$value": "{color.messenger-blue}", "$description": "Fundo da ação secundária" },
+    "action-secondary-text": { "$value": "{color.desktop-white}", "$description": "Texto da ação secundária" },
+    "action-disabled-background": { "$value": "{color.chrome-silver}", "$description": "Fundo da ação indisponível" },
+    "action-disabled-text": { "$value": "{color.system-black}", "$description": "Texto da ação indisponível" }
+  }
+}
