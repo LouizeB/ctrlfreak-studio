@@ -1,0 +1,37 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: var(--cf-border-width) solid var(--cf-theme-outline);
+  border-radius: var(--cf-border-radius);
+  box-shadow: var(--cf-shadow-offset) var(--cf-shadow-offset) 0 var(--cf-theme-outline);
+  background: var(--cf-theme-background);
+  color: var(--cf-theme-text);
+}
+
+.label {
+  padding: var(--cf-space-2) var(--cf-space-4);
+  border-bottom: var(--cf-border-width) solid var(--cf-theme-outline);
+  color: var(--cf-theme-label-text);
+}
+
+.neutral {
+  background: var(--cf-theme-label-neutral);
+}
+
+.collection {
+  background: var(--cf-theme-label-collection);
+}
+
+.affection {
+  background: var(--cf-theme-label-affection);
+}
+
+.content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--cf-space-3);
+  padding: var(--cf-space-5) var(--cf-space-4);
+}

@@ -21,7 +21,7 @@ const meta = {
     docs: {
       description: {
         component:
-          'Dispara uma ação. Para levar a pessoa a outra página, use o componente Link, que é o próximo da fila.',
+          'Dispara uma ação na própria tela. Para levar a pessoa a outra página, use o Link.',
       },
     },
   },

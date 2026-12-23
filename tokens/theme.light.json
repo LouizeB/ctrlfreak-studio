@@ -1,15 +1,65 @@
 {
   "theme": {
     "$type": "color",
-    "background": { "$value": "{color.desktop-white}", "$description": "Fundo da tela" },
-    "text": { "$value": "{color.system-black}", "$description": "Texto principal" },
-    "outline": { "$value": "{color.system-black}", "$description": "Contornos e sombras rígidas" },
-    "focus": { "$value": "{color.messenger-blue}", "$description": "Anel de foco do teclado" },
-    "action-primary-background": { "$value": "{color.toxic-lime}", "$description": "Fundo da ação principal" },
-    "action-primary-text": { "$value": "{color.system-black}", "$description": "Texto da ação principal" },
-    "action-secondary-background": { "$value": "{color.messenger-blue}", "$description": "Fundo da ação secundária" },
-    "action-secondary-text": { "$value": "{color.desktop-white}", "$description": "Texto da ação secundária" },
-    "action-disabled-background": { "$value": "{color.chrome-silver}", "$description": "Fundo da ação indisponível" },
-    "action-disabled-text": { "$value": "{color.system-black}", "$description": "Texto da ação indisponível" }
+    "background": {
+      "$value": "{color.desktop-white}",
+      "$description": "Fundo da tela"
+    },
+    "text": {
+      "$value": "{color.system-black}",
+      "$description": "Texto principal"
+    },
+    "outline": {
+      "$value": "{color.system-black}",
+      "$description": "Contornos e sombras rígidas"
+    },
+    "focus": {
+      "$value": "{color.messenger-blue}",
+      "$description": "Anel de foco do teclado"
+    },
+    "action-primary-background": {
+      "$value": "{color.toxic-lime}",
+      "$description": "Fundo da ação principal"
+    },
+    "action-primary-text": {
+      "$value": "{color.system-black}",
+      "$description": "Texto da ação principal"
+    },
+    "action-secondary-background": {
+      "$value": "{color.messenger-blue}",
+      "$description": "Fundo da ação secundária"
+    },
+    "action-secondary-text": {
+      "$value": "{color.desktop-white}",
+      "$description": "Texto da ação secundária"
+    },
+    "action-disabled-background": {
+      "$value": "{color.chrome-silver}",
+      "$description": "Fundo da ação indisponível"
+    },
+    "action-disabled-text": {
+      "$value": "{color.system-black}",
+      "$description": "Texto da ação indisponível"
+    },
+    "link": {
+      "$value": "{color.messenger-blue}",
+      "$description": "Link no meio do texto"
+    },
+    "label-neutral": {
+      "$value": "{color.chrome-silver}",
+      "$description": "Faixa neutra"
+    },
+    "label-collection": {
+      "$value": "{color.digital-lavender}",
+      "$description": "Faixa de personalização e coleções"
+    },
+    "label-affection": {
+      "$value": "{color.bubblegum-pink}",
+      "$description": "Faixa de detalhes afetivos"
+    },
+    "label-text": {
+      "$value": "{color.system-black}",
+      "$description": "Texto sobre as faixas"
+    }
   }
 }

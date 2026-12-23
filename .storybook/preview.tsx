@@ -4,7 +4,7 @@ import '../src/styles.css';
 const preview: Preview = {
   parameters: {
     a11y: { test: 'error' },
-    options: { storySort: { order: ['Comece aqui', 'Componentes'] } },
+    options: { storySort: { order: ['Comece aqui', 'Componentes', ['Texto', 'Botão', 'Link', 'Card', 'Seção']] } },
   },
   globalTypes: {
     theme: {
@@ -22,8 +22,11 @@ const preview: Preview = {
   },
   initialGlobals: { theme: 'light' },
   decorators: [
-    (Story, { globals }) => (
-      <div className="cf-surface" data-theme={globals.theme}>
+    (Story, { globals, parameters }) => (
+      <div
+        className={parameters.layout === 'fullscreen' ? undefined : 'cf-surface'}
+        data-theme={globals.theme}
+      >
         <Story />
       </div>
     ),
