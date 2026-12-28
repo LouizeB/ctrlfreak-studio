@@ -22,7 +22,7 @@
       "$description": "Fundo da ação principal"
     },
     "action-primary-text": {
-      "$value": "{color.desktop-white}",
+      "$value": "{color.system-black}",
       "$description": "Texto da ação principal"
     },
     "action-secondary-background": {
