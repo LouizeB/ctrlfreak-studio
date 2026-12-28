@@ -29,6 +29,7 @@ A página abre em http://localhost:5173.
 |---|---|
 | `npm run catalogo` | Abre o catálogo em http://localhost:6006 |
 | `npm run testes` | Testa cada exemplo do catálogo, com checagem de acessibilidade. Na primeira vez, rode antes `npx playwright install chromium` |
+| `npm run prova -- arquivo.stories.tsx` | Confere se o teste falhava antes da mudança e passa agora |
 | `npm run tipos` | Confere os tipos do código |
 | `npm run build` | Gera a página e o catálogo para publicar |
 

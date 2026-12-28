@@ -12,6 +12,7 @@
     "catalogo": "npm run tokens && storybook dev -p 6006",
     "tipos": "npm run tokens && tsc --noEmit",
     "testes": "npm run tokens && vitest run",
+    "prova": "node scripts/prova.mjs",
     "build": "npm run tipos && vite build && storybook build -o dist/catalogo"
   },
   "dependencies": {

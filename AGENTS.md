@@ -4,7 +4,7 @@ Siga a ordem, mesmo em trabalhos pequenos. Escreva para a Louize em português s
 
 1. **Isolar.** Crie uma branch a partir da `main` atualizada. Nunca envie nada direto para a `main`.
 2. **Construir.** Antes de começar, combine o que está errado, o que se quer e qual será a prova. Uma mudança por pull request, com cerca de 100 linhas. Se passar disso, sugira como dividir.
-3. **Provar.** Todo comportamento novo ganha um exemplo em `*.stories.tsx`. Em correções, mostre o teste falhando antes e passando depois. Mudou a aparência? Mostre a imagem.
+3. **Provar.** Todo comportamento novo ganha um exemplo em `*.stories.tsx`. Rode `npm run prova -- <arquivo de exemplos>`: ele confirma que o teste falha no código antigo e passa no novo. Para peça nova, acrescente `--peca-nova`. Leia o motivo da falha: erro de digitação também falha. Mudou a aparência? Mostre a imagem.
 4. **Entregar.** Abra o pull request com: o que muda, a prova, o que não foi testado e como desfazer. Quem junta à `main` é a Louize, ou a IA depois do "sim" dela para aquele pull request.
 
 ## O que conta como prova
