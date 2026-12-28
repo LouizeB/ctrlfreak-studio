@@ -34,6 +34,7 @@ A página abre em http://localhost:5173.
 
 ## Regras
 
+- O jeito de trabalhar, para pessoas e para a IA, está em [AGENTS.md](AGENTS.md).
 - O componente usa a função da cor (`action-primary-background`), nunca o valor bruto.
 - Todo componente nasce com exemplos no catálogo e passa na checagem de acessibilidade.
 - Este repositório é público. Não coloque aqui senhas, chaves nem notas do cofre.

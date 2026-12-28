@@ -1,0 +1,34 @@
+name: Conferir
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: conferir-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  conferir:
+    name: Tipos, testes e build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Instalar o navegador dos testes
+        run: npx playwright install --with-deps chromium
+      - name: Testar os exemplos do catálogo, com acessibilidade
+        run: npm run testes
+      - name: Conferir os tipos e gerar a página e o catálogo
+        run: npm run build
